@@ -100,10 +100,6 @@ bmkg-seismic-data-mining/
 ├── outputs/
 │   ├── figures/
 │   └── tables/
-├── reports/
-│   ├── draft_laporan.md
-│   └── infografis_wireframe.md
-├── src/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
